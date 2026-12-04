@@ -1,101 +1,86 @@
 [
   {
-    "file": "01-chul-hut.jpg",
-    "where": "Tour: wood fire",
-    "title": "Cooking food with fire wood as fuel",
-    "author": "HarunaSylvester",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cooking_food_with_fire_wood_as_fuel.jpg"
+    "file": "01-arrive.jpg",
+    "where": "Tour: the hotel from the road",
+    "by": "vyankatesh patil",
+    "kind": "guest",
+    "when": "May 2026"
   },
   {
-    "file": "02-chul-pot.jpg",
-    "where": "Tour: pot on the fire",
-    "title": "Cooking using fire wood",
-    "author": "Oratile Leipego",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cooking_using_fire_wood.jpg"
+    "file": "02-gate.jpg",
+    "where": "Tour: the stone gate; link-preview image",
+    "by": "Shilpesh More",
+    "kind": "guest",
+    "when": ""
   },
   {
-    "file": "03-chilli.jpg",
-    "where": "Tour: dried red chillies",
-    "title": "Old Bagan, Myanmar, Dried red chili (chilli) pepper",
-    "author": "Vyacheslav Argenberg",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Old_Bagan,_Myanmar,_Dried_red_chili_(chilli)_pepper.jpg"
+    "file": "03-hall.jpg",
+    "where": "Tour: the hall",
+    "by": "Sagar Chamoli",
+    "kind": "guest",
+    "when": ""
   },
   {
-    "file": "04-masala.jpg",
-    "where": "Tour: spice box",
-    "title": "Spices in an Indian kitchen",
-    "author": "Dharmadhyaksha",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Spices_in_an_Indian_kitchen.JPG"
+    "file": "04-chicken-raan.jpg",
+    "where": "Tour: chicken raan",
+    "by": "Sagar Chamoli",
+    "kind": "guest",
+    "when": ""
   },
   {
-    "file": "05-bhakri.jpg",
-    "where": "Tour: bhakri",
-    "title": "Nachni Jowar Bhakri NMM Soc Thane Maharashtra 01",
-    "author": "Om Bankar",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Nachni_Jowar_Bhakri_NMM_Soc_Thane_Maharashtra_01.jpg"
+    "file": "05-mutton-raan.jpg",
+    "where": "Tour: mutton raan",
+    "by": "Deepak Gaonkar",
+    "kind": "guest",
+    "when": ""
   },
   {
-    "file": "06-raan.jpg",
-    "where": "Tour and dishes: roast leg",
-    "title": "Roast leg of lamb",
-    "author": "CNEcija12345",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Roast_leg_of_lamb.jpg"
+    "file": "06-mutton-raan-top.jpg",
+    "where": "Tour: mutton raan from above",
+    "by": "Sagar Chamoli",
+    "kind": "guest",
+    "when": ""
   },
   {
     "file": "07-thali.jpg",
     "where": "Tour: thali",
-    "title": "Simple Maharashtrian meal",
-    "author": "Dharmadhyaksha",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Simple_Maharashtrian_meal.JPG"
+    "by": "somesh dhane",
+    "kind": "guest",
+    "when": ""
+  },
+  {
+    "file": "dish-chicken-raan.jpg",
+    "where": "Dishes: Chicken Raan",
+    "by": "Shilpesh More",
+    "kind": "guest",
+    "when": ""
   },
   {
     "file": "dish-thali.jpg",
-    "where": "Dishes: Gavakadchi thali",
-    "title": "Maharashtrian Non veg",
-    "author": "Docpic",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Maharashtrian_Non_veg.jpg"
+    "where": "Dishes: Village Thali",
+    "by": "Shilpesh More",
+    "kind": "guest",
+    "when": ""
   },
   {
-    "file": "dish-masala.jpg",
-    "where": "Dishes: mutton masala",
-    "title": "Bengali mutton curry - Kolkata - West Bengal",
-    "author": "Pkd2512",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bengali_mutton_curry_-_Kolkata_-_West_Bengal.jpg"
+    "file": "dish-mutton-raan.jpg",
+    "where": "Dishes: Mutton Raan",
+    "by": "Karan patil",
+    "kind": "guest",
+    "when": "November 2026"
   },
   {
-    "file": "band-sukka.jpg",
-    "where": "Statement band",
-    "title": "Jonna Rotte with Boti kura",
-    "author": "Shirishakatta",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Jonna_Rotte_with_Boti_kura.jpg"
+    "file": "band-sign.jpg",
+    "where": "The name on the stone wall",
+    "by": "Hotel Shauryawada",
+    "kind": "hotel",
+    "when": "July 2022"
   },
   {
-    "file": "menu-thali.jpg",
-    "where": "Menu",
-    "title": "Malwani Chicken Thali",
-    "author": "Shailesh V Nigawale",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Malwani_Chicken_Thali.jpg"
+    "file": "menu-alani.jpg",
+    "where": "Menu: alani soup",
+    "by": "nilesh narvekar",
+    "kind": "guest",
+    "when": ""
   }
 ]

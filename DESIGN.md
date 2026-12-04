@@ -2,9 +2,10 @@
 
 ## 1. Visual Theme & Atmosphere
 
-A night kitchen. The page opens in the dark beside a wood fire and walks the visitor from the stove to the plate
-as they scroll; after that it steps into the light for the menu and the address. Warm, heavy and plain-spoken,
-like a hand-painted Marathi signboard, not a five-star brochure.
+Arriving after dark. The page opens on the lit terrace of a stone wada and walks the visitor in as they scroll:
+through the gate, under the wooden roof of the hall, to the raan and the thali. After that it steps into the
+light for the menu and the address. Warm, heavy and plain-spoken, like the hotel's own signboard, not a
+five-star brochure.
 
 - Density 3 of 10 (airy: one idea per screen)
 - Variance 6 of 10 (left-aligned, asymmetric 7/5 and 8/4 splits)
@@ -12,7 +13,7 @@ like a hand-painted Marathi signboard, not a five-star brochure.
 
 ## 2. Color Palette & Roles
 
-Every colour is named after something in the kitchen.
+Every colour is named after something in the kitchen. The red and the yellow are close to the hotel's own sign.
 
 - **Kala** (#120D0A): black masala. Page ground for the tour, dishes, visit and footer.
 - **Kala raised** (#1D1612): image wells and placeholders on the dark ground.
@@ -41,14 +42,15 @@ footage). No gold, no purple, no pure black.
 - **Buttons:** flat turmeric, 50px tall, 3px corners, dark text. Hover lifts 2px and lightens; press sinks 1px.
   One primary action per screen: "Get directions".
 - **Text links:** underlined; the underline tightens and turns turmeric on hover.
-- **Photographs:** square corners (2px), no captions, no borders, no shadows. A photo zooms 3% inside its frame
-  on hover.
+- **Photographs:** real photographs of this hotel only. Square corners (2px), no captions, no borders, no
+  shadows. Each is darkened and warmed a little so phone pictures sit together. A photo zooms 3% inside its
+  frame on hover.
 - **Menu rows:** name, Marathi name underneath, dotted leader, price. A 2px rule under each group heading, like
   a printed card.
 - **Tour chapter rail:** five named ticks on the right (five bars along the bottom on phones). The active tick
   is longer and turmeric. Each is a button that jumps to its chapter.
 - **Header:** transparent over the tour; solid after it, where the directions button appears. On phones a
-  bottom action bar carries "Get directions" after the tour.
+  bottom action bar carries "Get directions" and "Call" after the tour.
 
 ## 5. Layout Principles
 
@@ -70,7 +72,8 @@ footage). No gold, no purple, no pure black.
 
 - No stock "luxury restaurant" look: black and gold, script fonts, centred hero with a thin serif.
 - No invented reviews, ratings, awards, "best in Pune" claims or customer counts.
-- No photo passed off as the hotel's own once the site is public. Stand-ins are for the preview only.
+- No stock photographs, no stand-ins and no AI-generated rooms or food. Only pictures of the real hotel.
+- No guest's photograph on the public site without that guest's permission.
 - No captions under photographs, no emoji, no all-caps eyebrow labels, no "scroll to explore".
 - No autoplaying sound, no pop-ups, no carousels.
 - No English-only dish names: Marathi first, then the transliteration, then a plain description.

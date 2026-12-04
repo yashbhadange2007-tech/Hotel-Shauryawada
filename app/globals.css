@@ -235,6 +235,18 @@ p {
   font-size: 1rem;
 }
 
+/* The second action beside a primary button: outlined, same height. */
+.btn--quiet {
+  background: transparent;
+  color: var(--pandhra);
+  box-shadow: inset 0 0 0 1.5px rgba(243, 235, 221, 0.5);
+}
+
+.btn--quiet:hover {
+  background: rgba(243, 235, 221, 0.08);
+  box-shadow: inset 0 0 0 1.5px var(--halad);
+}
+
 .link {
   display: inline-flex;
   align-items: center;
@@ -871,8 +883,16 @@ p {
   line-height: 1.5;
 }
 
-.visit .btn {
+.visit__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 24px;
   margin-top: 24px;
+}
+
+.visit__cost .link {
+  color: inherit;
 }
 
 .visit dl > div {
@@ -1084,7 +1104,7 @@ p {
   }
 
   .bar {
-    display: block;
+    display: grid;
     position: fixed;
     inset: auto 0 0 0;
     z-index: 30;
@@ -1106,8 +1126,17 @@ p {
     transition-delay: 0s;
   }
 
+  .bar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px;
+  }
+
   .bar .btn {
     width: 100%;
+  }
+
+  .bar .btn--quiet {
+    padding: 0 22px;
   }
 
   .foot {

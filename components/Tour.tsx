@@ -238,7 +238,7 @@ export default function Tour() {
       ref={root}
       className="tour"
       data-live={live}
-      aria-label="A tour of the kitchen, from the fire to the table"
+      aria-label="A walk through the hotel, from the gate to the table"
       style={{ ["--tour-screens" as string]: slides.length + 0.6 }}
     >
       <div className="tour__stage">
@@ -265,8 +265,8 @@ export default function Tour() {
                 <a className="btn" href={site.mapsUrl} target="_blank" rel="noopener">
                   Get directions
                 </a>
-                <a className="link" href="#menu">
-                  See the menu
+                <a className="link" href={site.phoneHref}>
+                  Call {site.phone}
                 </a>
               </div>
             </div>

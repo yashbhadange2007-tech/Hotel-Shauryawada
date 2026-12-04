@@ -1,4 +1,4 @@
-# Media: how to put the real hotel into the site
+# Media: the hotel's photographs and video
 
 Nothing in this folder is published. The scripts read from here and write the web-ready files into `public/`.
 
@@ -22,8 +22,8 @@ chapter 1, clip 2 under chapter 2, and so on.
    ```
    media/tour/01-gate.mp4
    media/tour/02-hall.mp4
-   media/tour/03-chul.mp4
-   media/tour/04-raan.mp4
+   media/tour/03-chicken-raan.mp4
+   media/tour/04-mutton-raan.mp4
    media/tour/05-thali.mp4
    ```
 
@@ -54,10 +54,10 @@ More frames make a smoother, heavier tour: `npm run tour -- --frames 180` (defau
 
 1. The entrance straight on at dusk, signboard lit, from across the road.
 2. The dining hall from the doorway, tables laid, before service.
-3. The chul with the fire going and a pot on it.
-4. The mutton raan, whole, on its serving plate, on a dark table. From 45 degrees.
+3. The chicken raan on its steel tray, on a dark table. From 45 degrees.
+4. The mutton raan, whole, on its black slab. From 45 degrees.
 5. A full Gavakadchi thali from directly above.
-6. Extra for the dish cards: mutton masala close up; bhakri being patted and cooked.
+6. Extra: the terrace lit at night from the road; the name on the stone wall; a bowl of alani soup from above.
 
 ### Flow prompts (use with the matching photograph as the first frame)
 
@@ -72,12 +72,12 @@ More frames make a smoother, heavier tour: `npm run tour -- --frames 180` (defau
 > end. Warm low light, brass and dark wood, faint haze in the air. Keep the room exactly as in the photograph.
 > One continuous shot, no cuts, no people, no added text.
 
-**03-chul** (photo 3)
-> Slow push-in toward the wood fire under the pot on this clay stove. Flames flicker, embers glow, a little
-> smoke and steam rise. The room is dark and the fire is the only light. Macro detail by the end of the shot.
-> One continuous shot, no cuts, no hands, no faces, no added text.
+**03-chicken-raan** (photo 3)
+> Slow push-in toward this roast chicken leg on its steel tray. Steam rises, the dry masala and coriander catch
+> a single warm key light, the background stays dark. Keep the dish exactly as in the photograph. One continuous
+> shot, no cuts, no hands, no added text.
 
-**04-raan** (photo 4)
+**04-mutton-raan** (photo 4)
 > Slow orbit a quarter of the way around this whole roasted leg of mutton on its plate, moving closer. Steam
 > rises, the glaze catches a single warm key light, the background stays dark. Keep the dish exactly as in the
 > photograph. One continuous shot, no cuts, no hands, no added text.
@@ -93,19 +93,25 @@ Windows PC; it cannot run in a cloud session.
 
 ## 2. The section photographs
 
-`media/stills/photos.json` lists the five photographs used below the tour (raan, thali, masala, sukka, table).
-To replace one: put your photograph in `media/stills/`, point that entry's `"file"` at it, set `"focal"` to
-where the dish sits in the frame (0 to 1 from the top left), then:
+`media/stills/photos.json` lists the photographs used below the tour (chicken raan, thali, mutton raan, the name
+on the wall, alani soup) and the link-preview image. To replace one: put your photograph in `media/stills/`,
+point that entry's `"file"` at it, set `"focal"` to where the subject sits in the frame (0 to 1 from the top
+left), then:
 
 ```bash
 npm run photos
 ```
 
-After the last stand-in is gone, delete its entry from `content/credits.json`. When that file is empty, remove
-the credits link and the "Preview build" line from the footer in `app/page.tsx`.
+When the hotel's own photograph replaces a guest's, change that entry in `content/credits.json` to
+`"kind": "hotel"`. When no guest photograph is left, remove the "Preview build" line from the footer in
+`app/page.tsx`.
 
-## 3. The stand-in tour (what is live now)
+## 3. The photo tour (what is live now)
 
 Until the clips exist, `npm run tour -- --stills` renders the tour from the photographs listed in
-`media/stills/tour.json` (a slow push-in on each, with dissolves). The source photographs are not in the
-repository; their Wikimedia Commons pages are listed in `content/credits.json`.
+`media/stills/tour.json` (a slow move across each, with dissolves). They are real photographs of the hotel from
+its Google Maps listing. Eleven of the twelve were taken by guests: `content/credits.json` says who took which.
+The full-size source files are not in the repository; only the processed frames are.
+
+Google shows only ten gallery photographs and a few review photographs without signing in, so this set is small.
+The hotel's own phone gallery will be bigger and better: send those and the whole site improves.

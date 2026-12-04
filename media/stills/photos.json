@@ -1,14 +1,14 @@
 [
   {
-    "name": "raan",
-    "file": "06-raan.jpg",
+    "name": "chicken",
+    "file": "dish-chicken-raan.jpg",
     "aspect": [
       3,
       2
     ],
     "focal": {
-      "x": 0.44,
-      "y": 0.45
+      "x": 0.5,
+      "y": 0.55
     },
     "zoom": 1.0,
     "widths": [
@@ -16,8 +16,8 @@
       1400
     ],
     "grade": {
-      "brightness": 0.97,
-      "saturation": 1.06,
+      "brightness": 0.92,
+      "saturation": 1.08,
       "contrast": 1.1
     },
     "vignette": 0.5
@@ -31,7 +31,7 @@
     ],
     "focal": {
       "x": 0.5,
-      "y": 0.47
+      "y": 0.52
     },
     "zoom": 1.0,
     "widths": [
@@ -39,21 +39,21 @@
       1040
     ],
     "grade": {
-      "brightness": 0.94,
+      "brightness": 0.92,
       "saturation": 1.08,
       "contrast": 1.08
     },
     "vignette": 0.5
   },
   {
-    "name": "masala",
-    "file": "dish-masala.jpg",
+    "name": "mutton",
+    "file": "dish-mutton-raan.jpg",
     "aspect": [
       4,
       3
     ],
     "focal": {
-      "x": 0.5,
+      "x": 0.45,
       "y": 0.5
     },
     "zoom": 1.0,
@@ -62,21 +62,21 @@
       1040
     ],
     "grade": {
-      "brightness": 0.98,
-      "saturation": 1.1,
+      "brightness": 0.92,
+      "saturation": 0.98,
       "contrast": 1.08
     },
-    "vignette": 0.4
+    "vignette": 0.45
   },
   {
-    "name": "sukka",
-    "file": "band-sukka.jpg",
+    "name": "sign",
+    "file": "band-sign.jpg",
     "aspect": [
       4,
       5
     ],
     "focal": {
-      "x": 0.55,
+      "x": 0.42,
       "y": 0.5
     },
     "zoom": 1.0,
@@ -85,33 +85,55 @@
       1000
     ],
     "grade": {
-      "brightness": 0.95,
-      "saturation": 1.08,
-      "contrast": 1.1
-    },
-    "vignette": 0.45
-  },
-  {
-    "name": "table",
-    "file": "menu-thali.jpg",
-    "aspect": [
-      1,
-      1
-    ],
-    "focal": {
-      "x": 0.5,
-      "y": 0.5
-    },
-    "zoom": 1.0,
-    "widths": [
-      520,
-      1000
-    ],
-    "grade": {
-      "brightness": 0.95,
+      "brightness": 0.96,
       "saturation": 1.06,
       "contrast": 1.08
     },
+    "vignette": 0.35
+  },
+  {
+    "name": "soup",
+    "file": "menu-alani.jpg",
+    "aspect": [
+      3,
+      4
+    ],
+    "focal": {
+      "x": 0.5,
+      "y": 0.48
+    },
+    "zoom": 1.0,
+    "widths": [
+      520,
+      1000
+    ],
+    "grade": {
+      "brightness": 0.95,
+      "saturation": 1.04,
+      "contrast": 1.08
+    },
     "vignette": 0.4
+  },
+  {
+    "name": "share",
+    "share": true,
+    "file": "02-gate.jpg",
+    "aspect": [
+      1200,
+      630
+    ],
+    "focal": {
+      "x": 0.5,
+      "y": 0.42
+    },
+    "zoom": 1.0,
+    "widths": [
+      1200
+    ],
+    "grade": {
+      "brightness": 0.98,
+      "saturation": 1.06,
+      "contrast": 1.06
+    }
   }
 ]

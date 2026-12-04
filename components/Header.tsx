@@ -46,6 +46,9 @@ export default function Header() {
         <a className="btn" href={site.mapsUrl} target="_blank" rel="noopener" tabIndex={past ? 0 : -1}>
           Get directions
         </a>
+        <a className="btn btn--quiet" href={site.phoneHref} tabIndex={past ? 0 : -1}>
+          Call
+        </a>
       </div>
     </>
   );

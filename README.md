@@ -1,12 +1,12 @@
 # Hotel Shauryawada
 
 A one-page website for Hotel Shauryawada, a Maharashtrian mutton and chicken restaurant on the Katraj Bypass at
-Handewadi, Pune. The first screen is a scroll-driven tour of the kitchen, from the wood fire to the plate; after
-it come three dishes to order first, a short menu, and how to find the place.
+Handewadi, Pune. The first screen is a scroll-driven walk through the hotel, from the stone gate to the plate;
+after it come the dishes guests order most, a short menu, and how to find the place.
 
-> **Preview build.** The photographs are licensed stand-ins from Wikimedia Commons, not the hotel's own, and
-> every fact (prices, hours, outlets) came from public listings. Replace both before the site goes public. See
-> "Before going public" below.
+> **Preview build.** Every photograph shows the real hotel and comes from its Google Maps listing, but only one
+> was uploaded by the hotel. The other eleven were posted by guests and belong to them. Prices came from
+> third-party listings. Sort out both before the site goes public. See "Before going public" below.
 
 ## Run it
 
@@ -36,7 +36,7 @@ time so link previews (WhatsApp, Instagram) show the right image.
 
 ```
 content/site.ts        every word and fact on the page (name, address, hours, chapters, dishes, menu)
-content/credits.json   authors and licences of the stand-in photographs
+content/credits.json   who took each photograph (the hotel or a guest)
 content/tour.json      written by `npm run tour`; do not edit by hand
 app/page.tsx           the page: tour, dishes, statement band, menu, visit, footer
 app/globals.css        the whole design: colours, type, layout
@@ -44,7 +44,7 @@ components/Tour.tsx    the scroll tour (canvas frame sequence, chapter text, cha
 components/Header.tsx  header and the phone "Get directions" bar
 scripts/               build-tour.mjs and build-photos.mjs
 media/                 raw clips and photographs, plus how to replace them (media/README.md)
-public/tour/           the tour frames (120 wide + 120 phone, about 15 MB together)
+public/tour/           the tour frames (120 wide + 120 phone, about 17 MB together)
 public/img/            the section photographs
 PRODUCT.md, DESIGN.md  what the site is for, and its design rules
 ```
@@ -58,16 +58,17 @@ frame, so the visitor drives the camera. Frames load coarse-to-fine, so it start
 their own tall frames. With "reduce motion" switched on, or with JavaScript off, the tour becomes five plain
 stacked screens.
 
-Right now the frames are slow push-ins on photographs. To use real footage, put one video clip per chapter in
+Right now the frames are slow push-ins on real photographs of the hotel. To use video, put one clip per chapter in
 `media/tour/` and run `npm run tour`. The shot list and the Google Flow prompts are in `media/README.md`.
 
 ## Before going public
 
-1. **Replace every photograph and the tour footage** with the hotel's own (`media/README.md`). The stand-ins
-   show the right kind of food, not this kitchen's food.
-2. **Confirm every fact with the owner.** Each unverified item is flagged `confirm: true` in `content/site.ts`:
-   prices, opening hours, the outlet list, and the line that the kitchen cooks on a wood-fired chul.
-3. **Add a phone number.** There is none on the site because none could be verified.
-4. **Check the address.** Listings disagree (Handewadi, Undri). The map button searches by name for now; swap
-   `mapsUrl` in `content/site.ts` for the hotel's own Google Maps link.
-5. Delete the "Preview build" line in the footer and the credits page once no stand-in is left.
+1. **Clear the guest photographs.** Eleven of the twelve pictures were taken by guests (`content/credits.json`
+   names each one). Ask each guest, or better, replace them with the hotel's own photographs
+   (`media/README.md` has the shot list). A photograph of your restaurant still belongs to whoever took it.
+2. **Confirm the prices with the owner.** Every price, the cost for two and the outlet list are flagged
+   `confirm: true` in `content/site.ts`; they came from third-party listings, not from the hotel.
+3. **Check each dish photograph matches its name.** Chicken and mutton were told apart by the guests' own
+   captions and by the plate (steel tray or black slab). The owner will know at a glance.
+4. **Refresh the review numbers.** The rating and review counts were read from Google Maps in December 2026.
+5. Delete the "Preview build" line in the footer once every photograph is the hotel's own.

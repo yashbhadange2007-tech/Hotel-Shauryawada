@@ -5,14 +5,14 @@ import "./globals.css";
 export const metadata: Metadata = {
   // Set SITE_URL to the live address (for example on Vercel) so link previews resolve.
   metadataBase: new URL(process.env.SITE_URL ?? "http://localhost:3000"),
-  title: `${site.name}, ${site.city}: mutton raan and village thalis`,
+  title: `${site.name}, ${site.city}: raan and village thalis in a stone wada`,
   description: site.description,
   openGraph: {
     title: `${site.name}, ${site.city}`,
     description: site.description,
     type: "website",
     locale: "en_IN",
-    images: [{ url: "/share.jpg", width: 1200, height: 630, alt: "A whole roast leg of mutton" }],
+    images: [{ url: "/share.jpg", width: 1200, height: 630, alt: "The stone gate of Hotel Shauryawada at night, with its lit signboard" }],
   },
 };
 

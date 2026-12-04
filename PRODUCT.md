@@ -2,9 +2,9 @@
 
 ## What it is
 
-A one-page site for Hotel Shauryawada, a Maharashtrian mutton and chicken restaurant on the Katraj Bypass at
-Handewadi, Pune (in Maharashtra a "hotel" is a restaurant). Known for whole mutton raan and village-style
-(Gavakadchi) thalis.
+A one-page site for Hotel Shauryawada, a Marathi restaurant built like a stone wada on the Katraj Bypass at
+Handewadi, Pune (in Maharashtra a "hotel" is a restaurant). Its signboard reads "बेत गावाकडचा", a feast the
+village way. In its Google reviews guests name chicken raan most often, then the mutton thali.
 
 ## Who it is for
 
@@ -13,8 +13,8 @@ often in the car. They want three things fast: what the food looks like, what it
 
 ## The one job
 
-Make them hungry, then get them to the door. The main action is **Get directions**. The second is **See the
-menu**. There is no online booking or ordering yet.
+Make them hungry, then get them to the door. The main action is **Get directions**. The second is **Call**.
+There is no online booking or ordering on the site.
 
 ## Mode
 
@@ -27,11 +27,12 @@ English. No adjectives a menu would not use, no claims the hotel has not made.
 
 ## What is still unconfirmed
 
-Every fact came from public listings, not from the hotel. See the `confirm: true` flags in `content/site.ts`:
-prices, hours, the outlet list, and the claim that the kitchen cooks on a chul. There is no phone number on
-the site because none has been verified.
+Name, address, phone, hours and review counts were read from the hotel's own Google Maps listing in December
+2026. Prices, the cost for two and the list of other outlets came from third-party listings; each is flagged
+`confirm: true` in `content/site.ts` and needs the owner's word.
 
 ## What must be replaced before going public
 
-All eleven photographs and the tour footage are licensed stand-ins from Wikimedia Commons (`content/credits.json`).
-They show the right kind of food, not this kitchen's food. See `media/README.md`.
+All twelve photographs are of the real hotel, from its Google Maps listing. One was uploaded by the hotel; eleven
+were posted by guests and are theirs (`content/credits.json`). Get each guest's permission or replace the
+picture with the hotel's own. See `media/README.md`.

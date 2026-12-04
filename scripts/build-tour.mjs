@@ -8,12 +8,12 @@
  *
  * VIDEO MODE (the real thing)
  *   Put one clip per chapter in media/tour/, named so they sort in order:
- *     01-chul.mp4  02-masala.mp4  03-bhakri.mp4  04-raan.mp4  05-thali.mp4
+ *     01-gate.mp4  02-hall.mp4  03-chicken-raan.mp4  04-mutton-raan.mp4  05-thali.mp4
  *   Optional 9:16 versions of the same clips go in media/tour-portrait/ under the same
  *   names; without them the phone frames are cropped from the centre of the wide clips.
  *   Chapter i of content/site.ts is shown over clip i. Needs ffmpeg and ffprobe.
  *
- * STILLS MODE (the stand-in until the clips exist)
+ * STILLS MODE (photographs, until the clips exist)
  *   Reads media/stills/tour.json and renders a slow push-in on each photograph with a
  *   dissolve between them.
  *

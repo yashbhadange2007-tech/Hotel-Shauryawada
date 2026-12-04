@@ -5,8 +5,9 @@
  *
  *   node scripts/build-photos.mjs
  *
- * To swap in the hotel's own photographs: drop the file in media/stills/, point the
- * entry's "file" at it, set "focal" to the subject (0..1 from the top left) and run again.
+ * To swap a photograph: drop the file in media/stills/, point the entry's "file" at it,
+ * set "focal" to the subject (0..1 from the top left) and run again.
+ * The entry marked "share": true is written to public/share.jpg (the link-preview image).
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -54,18 +55,10 @@ for (const p of list) {
       const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"><defs><radialGradient id="v" cx="${p.focal.vx ?? 0.5}" cy="${p.focal.vy ?? 0.5}" r="0.75"><stop offset="0.35" stop-color="#120d0a" stop-opacity="0"/><stop offset="1" stop-color="#120d0a" stop-opacity="${p.vignette}"/></radialGradient></defs><rect width="100%" height="100%" fill="url(#v)"/></svg>`;
       img = sharp(await img.png().toBuffer()).composite([{ input: Buffer.from(svg) }]);
     }
-    const out = path.join(OUT, `${p.name}-${w}.webp`);
-    await img.webp({ quality: 78, effort: 5 }).toFile(out);
-    console.log(`${p.name}-${w}.webp  ${w}x${h}  ${(fs.statSync(out).size / 1024).toFixed(0)} KB`);
+    // An entry with "share": true becomes the link-preview image instead of a section photo.
+    const out = p.share ? path.join(ROOT, "public/share.jpg") : path.join(OUT, `${p.name}-${w}.webp`);
+    if (p.share) await img.jpeg({ quality: 82, mozjpeg: true }).toFile(out);
+    else await img.webp({ quality: 78, effort: 5 }).toFile(out);
+    console.log(`${path.basename(out)}  ${w}x${h}  ${(fs.statSync(out).size / 1024).toFixed(0)} KB`);
   }
 }
-
-// The share image for link previews.
-const lead = list[0];
-await sharp(path.join(DIR, lead.file))
-  .rotate()
-  .resize(1200, 630, { fit: "cover", position: "centre" })
-  .modulate({ brightness: 0.95, saturation: 1.06 })
-  .jpeg({ quality: 82, mozjpeg: true })
-  .toFile(path.join(ROOT, "public/share.jpg"));
-console.log("share.jpg  1200x630");
