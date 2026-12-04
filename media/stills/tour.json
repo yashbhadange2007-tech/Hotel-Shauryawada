@@ -1,0 +1,238 @@
+{
+  "dissolve": 5,
+  "vignette": 0.55,
+  "chapters": [
+    {
+      "id": "chul",
+      "stills": [
+        {
+          "file": "01-chul-hut.jpg",
+          "frames": 18,
+          "from": {
+            "x": 0.5,
+            "y": 0.56,
+            "z": 1.0
+          },
+          "to": {
+            "x": 0.44,
+            "y": 0.62,
+            "z": 1.45
+          },
+          "portrait": {
+            "from": {
+              "x": 0.45,
+              "y": 0.6,
+              "z": 1.0
+            },
+            "to": {
+              "x": 0.44,
+              "y": 0.64,
+              "z": 1.3
+            }
+          },
+          "grade": {
+            "brightness": 0.8,
+            "saturation": 1.2,
+            "contrast": 1.22
+          }
+        },
+        {
+          "file": "02-chul-pot.jpg",
+          "frames": 14,
+          "from": {
+            "x": 0.5,
+            "y": 0.56,
+            "z": 1.05
+          },
+          "to": {
+            "x": 0.44,
+            "y": 0.68,
+            "z": 1.5
+          },
+          "portrait": {
+            "from": {
+              "x": 0.44,
+              "y": 0.6,
+              "z": 1.0
+            },
+            "to": {
+              "x": 0.43,
+              "y": 0.68,
+              "z": 1.25
+            }
+          },
+          "grade": {
+            "brightness": 0.86,
+            "saturation": 1.08,
+            "contrast": 1.14
+          }
+        }
+      ]
+    },
+    {
+      "id": "masala",
+      "stills": [
+        {
+          "file": "03-chilli.jpg",
+          "frames": 12,
+          "from": {
+            "x": 0.5,
+            "y": 0.5,
+            "z": 1.0
+          },
+          "to": {
+            "x": 0.56,
+            "y": 0.5,
+            "z": 1.35
+          },
+          "grade": {
+            "brightness": 0.8,
+            "saturation": 1.05,
+            "contrast": 1.12,
+            "soften": 1.1
+          }
+        },
+        {
+          "file": "04-masala.jpg",
+          "frames": 14,
+          "from": {
+            "x": 0.5,
+            "y": 0.55,
+            "z": 1.0
+          },
+          "to": {
+            "x": 0.42,
+            "y": 0.5,
+            "z": 1.5
+          },
+          "portrait": {
+            "from": {
+              "x": 0.5,
+              "y": 0.55,
+              "z": 1.0
+            },
+            "to": {
+              "x": 0.46,
+              "y": 0.5,
+              "z": 1.25
+            }
+          },
+          "grade": {
+            "brightness": 0.98,
+            "saturation": 1.05,
+            "contrast": 1.08
+          }
+        }
+      ]
+    },
+    {
+      "id": "bhakri",
+      "stills": [
+        {
+          "file": "05-bhakri.jpg",
+          "frames": 20,
+          "from": {
+            "x": 0.5,
+            "y": 0.47,
+            "z": 1.0
+          },
+          "to": {
+            "x": 0.48,
+            "y": 0.45,
+            "z": 1.28
+          },
+          "portrait": {
+            "from": {
+              "x": 0.5,
+              "y": 0.48,
+              "z": 1.0
+            },
+            "to": {
+              "x": 0.5,
+              "y": 0.46,
+              "z": 1.14
+            }
+          },
+          "grade": {
+            "brightness": 0.84,
+            "saturation": 1.08,
+            "contrast": 1.12,
+            "soften": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "raan",
+      "stills": [
+        {
+          "file": "06-raan.jpg",
+          "frames": 21,
+          "from": {
+            "x": 0.5,
+            "y": 0.5,
+            "z": 1.0
+          },
+          "to": {
+            "x": 0.42,
+            "y": 0.42,
+            "z": 1.4
+          },
+          "portrait": {
+            "from": {
+              "x": 0.42,
+              "y": 0.5,
+              "z": 1.0
+            },
+            "to": {
+              "x": 0.4,
+              "y": 0.45,
+              "z": 1.15
+            }
+          },
+          "grade": {
+            "brightness": 0.94,
+            "saturation": 1.06,
+            "contrast": 1.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "thali",
+      "stills": [
+        {
+          "file": "07-thali.jpg",
+          "frames": 21,
+          "from": {
+            "x": 0.5,
+            "y": 0.5,
+            "z": 1.0
+          },
+          "to": {
+            "x": 0.6,
+            "y": 0.42,
+            "z": 1.35
+          },
+          "portrait": {
+            "from": {
+              "x": 0.5,
+              "y": 0.5,
+              "z": 1.0
+            },
+            "to": {
+              "x": 0.55,
+              "y": 0.46,
+              "z": 1.12
+            }
+          },
+          "grade": {
+            "brightness": 0.95,
+            "saturation": 1.08,
+            "contrast": 1.1
+          }
+        }
+      ]
+    }
+  ]
+}

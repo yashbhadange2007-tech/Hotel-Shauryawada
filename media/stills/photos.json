@@ -1,0 +1,117 @@
+[
+  {
+    "name": "raan",
+    "file": "06-raan.jpg",
+    "aspect": [
+      3,
+      2
+    ],
+    "focal": {
+      "x": 0.44,
+      "y": 0.45
+    },
+    "zoom": 1.0,
+    "widths": [
+      800,
+      1400
+    ],
+    "grade": {
+      "brightness": 0.97,
+      "saturation": 1.06,
+      "contrast": 1.1
+    },
+    "vignette": 0.5
+  },
+  {
+    "name": "thali",
+    "file": "dish-thali.jpg",
+    "aspect": [
+      4,
+      3
+    ],
+    "focal": {
+      "x": 0.5,
+      "y": 0.47
+    },
+    "zoom": 1.0,
+    "widths": [
+      560,
+      1040
+    ],
+    "grade": {
+      "brightness": 0.94,
+      "saturation": 1.08,
+      "contrast": 1.08
+    },
+    "vignette": 0.5
+  },
+  {
+    "name": "masala",
+    "file": "dish-masala.jpg",
+    "aspect": [
+      4,
+      3
+    ],
+    "focal": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "zoom": 1.0,
+    "widths": [
+      560,
+      1040
+    ],
+    "grade": {
+      "brightness": 0.98,
+      "saturation": 1.1,
+      "contrast": 1.08
+    },
+    "vignette": 0.4
+  },
+  {
+    "name": "sukka",
+    "file": "band-sukka.jpg",
+    "aspect": [
+      4,
+      5
+    ],
+    "focal": {
+      "x": 0.55,
+      "y": 0.5
+    },
+    "zoom": 1.0,
+    "widths": [
+      520,
+      1000
+    ],
+    "grade": {
+      "brightness": 0.95,
+      "saturation": 1.08,
+      "contrast": 1.1
+    },
+    "vignette": 0.45
+  },
+  {
+    "name": "table",
+    "file": "menu-thali.jpg",
+    "aspect": [
+      1,
+      1
+    ],
+    "focal": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "zoom": 1.0,
+    "widths": [
+      520,
+      1000
+    ],
+    "grade": {
+      "brightness": 0.95,
+      "saturation": 1.06,
+      "contrast": 1.08
+    },
+    "vignette": 0.4
+  }
+]
